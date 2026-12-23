@@ -1,0 +1,470 @@
+
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#650D24">
+<meta name="description" content="Loan Sri Lanka - Online Loan Services">
+<title>Loan Sri Lanka 🇱🇰</title>
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body{
+ font-family:Arial,sans-serif;
+ color:#43202A;
+ line-height:1.6;
+ background:linear-gradient(135deg,#fff8e9,#fffdf8 40%,#f2fff7 75%,#fff5e9);
+}
+
+/* HEADER */
+header{
+ background:linear-gradient(135deg,#650D24,#8C1535,#4B0A1B);
+ color:white;
+ text-align:center;
+ padding:30px 15px;
+ border-bottom:5px solid #F5C64D;
+}
+
+.logo{
+ font-size:27px;
+ font-weight:900;
+ letter-spacing:1px;
+}
+
+.tagline{
+ color:#FFE5A2;
+ font-size:13px;
+ margin-top:5px;
+}
+
+/* FLAG STRIPE */
+.flag-stripe{
+ display:flex;
+ height:7px;
+ width:100%;
+}
+
+.flag-stripe span{flex:1}
+
+/* HERO */
+.hero{
+ background:linear-gradient(120deg,#8C1535,#650D24);
+ color:white;
+ text-align:center;
+ padding:38px 20px;
+ border-bottom:4px solid #F5C64D;
+}
+
+.hero h1{
+ font-size:25px;
+ margin-bottom:10px;
+}
+
+.hero p{
+ font-size:14px;
+ color:#FFE8C1;
+}
+
+/* MAIN */
+.container{
+ max-width:950px;
+ margin:auto;
+ padding:25px 16px;
+}
+
+.section-title{
+ text-align:center;
+ font-size:22px;
+ color:#650D24;
+ margin-bottom:8px;
+}
+
+.section-description{
+ text-align:center;
+ font-size:13px;
+ color:#806C69;
+ margin-bottom:25px;
+}
+
+/* LOAN CARDS */
+.grid{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:16px;
+}
+
+.card{
+ background:white;
+ border:1px solid #E8D8B0;
+ border-radius:17px;
+ padding:20px 15px;
+ text-align:center;
+ box-shadow:0 5px 18px #650D2412;
+ transition:.2s;
+}
+
+.card:hover{
+ transform:translateY(-4px);
+ box-shadow:0 8px 22px #650D2420;
+}
+
+.logo-box{
+ height:85px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ margin-bottom:12px;
+}
+
+.logo-box img{
+ max-width:155px;
+ max-height:70px;
+ object-fit:contain;
+}
+
+.card h3{
+ font-size:18px;
+ color:#650D24;
+ margin-bottom:8px;
+}
+
+.card p{
+ font-size:12px;
+ color:#806F6A;
+ min-height:40px;
+}
+
+/* GREEN APPLY BUTTON */
+.btn{
+ display:block;
+ background:linear-gradient(135deg,#00A65A,#007A3D);
+ color:white;
+ text-decoration:none;
+ padding:12px;
+ border-radius:9px;
+ font-size:13px;
+ font-weight:bold;
+ margin-top:15px;
+ border:1px solid #F5C64D;
+ transition:.2s;
+}
+
+.btn:hover{
+ background:linear-gradient(135deg,#008A50,#005F35);
+}
+
+/* GUIDE */
+.guide{
+ background:white;
+ border:1px solid #E8D8B0;
+ padding:22px;
+ border-radius:17px;
+ margin-top:30px;
+ box-shadow:0 5px 18px #650D2410;
+}
+
+.guide-intro{
+ text-align:center;
+ color:#806C69;
+ font-size:14px;
+ margin:10px 0 20px;
+}
+
+.guide-item{
+ display:flex;
+ align-items:flex-start;
+ gap:15px;
+ padding:17px 0;
+ border-bottom:1px solid #F0E8DB;
+}
+
+.step-number{
+ min-width:40px;
+ height:40px;
+ background:#008A50;
+ color:white;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ border-radius:10px;
+ font-weight:bold;
+}
+
+.guide-item h3{
+ font-size:15px;
+ color:#650D24;
+ margin-bottom:5px;
+}
+
+.guide-item p{
+ font-size:13px;
+ color:#766D69;
+ line-height:1.8;
+}
+
+/* WARNING */
+.guide-warning{
+ background:#FFF4D8;
+ color:#765018;
+ padding:15px;
+ border-radius:10px;
+ margin-top:20px;
+ font-size:13px;
+ line-height:1.8;
+ border-left:4px solid #D7AD43;
+}
+
+/* FOOTER */
+footer{
+ background:linear-gradient(135deg,#650D24,#008A50);
+ color:white;
+ text-align:center;
+ padding:28px 15px;
+ margin-top:30px;
+ border-top:4px solid #F5C64D;
+}
+
+footer strong{font-size:19px}
+
+footer p{
+ font-size:12px;
+ color:#F5E9D7;
+ margin-top:5px;
+}
+
+/* MOBILE */
+@media(min-width:650px){
+ .grid{grid-template-columns:repeat(3,1fr)}
+}
+
+@media(max-width:360px){
+ .grid{grid-template-columns:1fr}
+ .logo{font-size:22px}
+ .hero h1{font-size:21px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+ <div class="logo">🇱🇰 LOAN SRI LANKA</div>
+ <div class="tagline">YOUR ONLINE LOAN GUIDE</div>
+</header>
+
+<!-- FLAG COLORS -->
+<div class="flag-stripe">
+ <span style="background:#FF7900"></span>
+ <span style="background:#008A50"></span>
+ <span style="background:#F5C64D"></span>
+ <span style="background:#8C1535"></span>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+ <h1>Find The Right Loan For You</h1>
+ <p>ඔබට ගැළපෙන Online Loan සේවාව තෝරාගන්න.</p>
+</section>
+
+<main class="container">
+
+<!-- LOAN SERVICES -->
+<h2 class="section-title">Available Loan Services</h2>
+
+<p class="section-description">
+ කැමති Loan සේවාවක් තෝරා Apply Now කරන්න.
+</p>
+
+<div class="grid" id="offers"></div>
+
+<!-- SINHALA GUIDE -->
+<section class="guide">
+
+<h2 class="section-title">ණයක් ලබාගන්නේ කෙසේද?</h2>
+
+<p class="guide-intro">
+ පහත පියවර අනුගමනය කර ඔබට කැමති වෙබ් අඩවියක්
+ හරහා Online Loan එකක් සඳහා අයදුම් කළ හැකියි.
+</p>
+
+<div class="guide-item">
+ <div class="step-number">01</div>
+ <div>
+  <h3>කැමති වෙබ් අඩවිය තෝරන්න</h3>
+  <p>ඉහත දක්වා ඇති Loan සේවා 7 අතරින් ඔබට කැමති වෙබ් අඩවියක් තෝරා Apply Now බොත්තම ඔබන්න.</p>
+ </div>
+</div>
+
+<div class="guide-item">
+ <div class="step-number">02</div>
+ <div>
+  <h3>අදාළ වෙබ් අඩවියට පිවිසෙන්න</h3>
+  <p>ඔබ තෝරාගත් සමාගමේ වෙබ් අඩවියට පිවිස එහි ඇති Loan Application ක්‍රියාවලිය ආරම්භ කරන්න.</p>
+ </div>
+</div>
+
+<div class="guide-item">
+ <div class="step-number">03</div>
+ <div>
+  <h3>අයදුම්පත පුරවන්න</h3>
+  <p>අවශ්‍ය නම, දුරකථන අංකය, හැඳුනුම්පත් විස්තර සහ අනෙකුත් තොරතුරු නිවැරදිව ඇතුළත් කරන්න.</p>
+ </div>
+</div>
+
+<div class="guide-item">
+ <div class="step-number">04</div>
+ <div>
+  <h3>අනන්‍යතාව තහවුරු කරන්න</h3>
+  <p>අදාළ සමාගම ඉල්ලා සිටින ලේඛන සහ අනන්‍යතා තහවුරු කිරීමේ පියවර සම්පූර්ණ කරන්න.</p>
+ </div>
+</div>
+
+<div class="guide-item">
+ <div class="step-number">05</div>
+ <div>
+  <h3>ණය කොන්දේසි පරීක්ෂා කරන්න</h3>
+  <p>පොලී අනුපාත, සේවා ගාස්තු, ආපසු ගෙවිය යුතු මුළු මුදල සහ ගෙවීමේ කාලසීමාව හොඳින් පරීක්ෂා කරන්න.</p>
+ </div>
+</div>
+
+<div class="guide-item">
+ <div class="step-number">06</div>
+ <div>
+  <h3>අයදුම්පත යොමු කරන්න</h3>
+  <p>සියලු තොරතුරු පරීක්ෂා කර Application එක Submit කරන්න.</p>
+ </div>
+</div>
+
+<div class="guide-item">
+ <div class="step-number">07</div>
+ <div>
+  <h3>ණය මුදල ලබාගන්න</h3>
+  <p>ඔබගේ අයදුම්පත අනුමත වුවහොත් අදාළ සමාගමේ නියමයන් අනුව ණය මුදල ලබාගත හැකියි.</p>
+ </div>
+</div>
+
+<div class="guide-warning">
+ ⚠️ <b>වැදගත් දැනුම්දීමක්</b><br>
+ ණයක් ලබාගැනීමට පෙර පොලී අනුපාත, සියලුම ගාස්තු සහ ආපසු ගෙවීමේ කොන්දේසි හොඳින් කියවන්න.
+ ඔබට ආපසු ගෙවිය හැකි මුදලක් පමණක් ණයට ගන්න.
+ ණය අනුමැතිය සහතික කළ නොහැක.
+</div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+ <strong>🇱🇰 LOAN SRI LANKA</strong>
+ <p>Online Loan Information Platform</p>
+ <p>© 2026 Loan Sri Lanka. All Rights Reserved.</p>
+</footer>
+
+<!-- AFFILIATE LINKS -->
+<script>
+
+const offers = [
+
+{
+ name:"CashX.lk",
+ domain:"cashx.lk",
+ url:"https://go.lead-cash.com/click?pid=1672&offer_id=288"
+},
+
+{
+ name:"Fino.lk",
+ domain:"fino.lk",
+ url:"https://link.lead-cash.com/click?pid=1672&offer_id=400"
+},
+
+{
+ name:"Crezu.lk",
+ domain:"crezu.lk",
+ url:"https://link.lead-cash.com/click?pid=1672&offer_id=403"
+},
+
+{
+ name:"LoanPlus.lk",
+ domain:"loanplus.lk",
+ url:"https://link.lead-cash.com/click?pid=1672&offer_id=430"
+},
+
+{
+ name:"Monigo.lk",
+ domain:"monigo.lk",
+ url:"https://link.lead-cash.com/click?pid=1672&offer_id=576"
+},
+
+{
+ name:"OnCredit.lk",
+ domain:"oncredit.lk",
+ url:"https://go.lead-cash.com/click?pid=1672&offer_id=577"
+},
+
+{
+ name:"Binixo.lk",
+ domain:"binixo.lk",
+ url:"https://link.lead-cash.com/click?pid=1672&offer_id=586"
+}
+
+];
+
+const container = document.getElementById("offers");
+
+offers.forEach(offer => {
+
+ const card = document.createElement("div");
+ card.className = "card";
+
+ const logoBox = document.createElement("div");
+ logoBox.className = "logo-box";
+
+ const img = document.createElement("img");
+
+ img.src =
+ "https://www.google.com/s2/favicons?domain=" +
+ encodeURIComponent(offer.domain) + "&sz=128";
+
+ img.alt = offer.name + " logo";
+
+ img.onerror = function(){
+  this.style.display = "none";
+ };
+
+ logoBox.appendChild(img);
+
+ const title = document.createElement("h3");
+ title.textContent = offer.name;
+
+ const description = document.createElement("p");
+ description.textContent =
+ "Explore available loan services at " + offer.name + ".";
+
+ const button = document.createElement("a");
+ button.className = "btn";
+ button.href = offer.url;
+ button.target = "_blank";
+ button.rel = "noopener noreferrer";
+ button.textContent = "APPLY NOW →";
+
+ card.appendChild(logoBox);
+ card.appendChild(title);
+ card.appendChild(description);
+ card.appendChild(button);
+
+ container.appendChild(card);
+
+});
+
+</script>
+
+</body>
+</html>
